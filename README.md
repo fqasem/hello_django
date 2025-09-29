@@ -1,5 +1,5 @@
 # hello_django
-Django hello world exam
+Django hello world example
 
 ## Guide:
 
